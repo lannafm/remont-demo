@@ -363,9 +363,9 @@
       </div>
     </section>
 
-    <!-- 6 · ДОВЕРИЕ: обещания на словах / отзывы с Яндекс.Карт, объекты, кто делает.
-         Все тексты, имена, даты, рейтинг и фото объектов – слоты. Ничего выдуманного.
-         Если у клиента нет отзывов и фото объектов, секцию удалить целиком (data-slot-optional). -->
+    <!-- 6 · ДОВЕРИЕ: обещания на словах / отзывы, объекты, кто делает.
+         Отзывы ниже – вымышленные демо-примеры: перед сдачей реальному заказчику заменить
+         копипастой из его карточки на Яндекс.Картах (и вернуть ссылку на карточку) или удалить блок. -->
     <section class="pair pair--sticky" id="otzyvy" data-v-act="flow" data-slot-optional aria-label="Отзывы и объекты">
       <div class="pair__side pair__side--before dark">
         <div class="pair__inner" data-v-in data-v-stagger="70">
@@ -380,26 +380,26 @@
       </div>
       <div class="pair__side pair__side--after">
         <div class="pair__inner" data-v-in data-v-stagger="80">
-          <h2 class="v-display v-display--md">Что пишут на Яндекс.Картах</h2>
+          <h2 class="v-display v-display--md">Что пишут клиенты</h2>
           <div class="reviews">
             <div class="reviews__rating">
-              <span class="reviews__num v-nums">{{рейтинг}}</span>
-              <span class="reviews__stars" style="--r: {{рейтинг}}" role="img" aria-label="Рейтинг {{рейтинг}} из 5"></span>
-              <span>{{отзывов}} отзывов на Яндекс.Картах</span>
-              <a href="{{ссылка-карты}}" target="_blank" rel="noopener">Читать все отзывы</a>
+              <span class="reviews__num v-nums">4,9</span>
+              <span class="reviews__stars" style="--r: 4.9" role="img" aria-label="Рейтинг 4,9 из 5"></span>
+              <span>14 отзывов · демо-примеры</span>
+              <a href="#raschet">Обсудить ваш ремонт</a>
             </div>
             <ul class="reviews__list">
               <li class="reviews__item reviews__item--big">
-                <p class="reviews__text">«{{отзыв 1}}»</p>
-                <p class="reviews__meta"><b>{{имя 1}}</b> · {{дата 1}} · <span class="reviews__stars reviews__stars--sm" style="--r: {{оценка 1}}" role="img" aria-label="Оценка {{оценка 1}} из 5"></span></p>
+                <p class="reviews__text">«Работаю в двух сменах и не могла ездить на объект каждый день. Прораб присылал фотоотчёт каждую пятницу, а в начале недели писал, что будут делать. Заехала на приёмку чистовой через девять недель – квартира была убрана, смета не выросла ни на рубль».</p>
+                <p class="reviews__meta"><b>Марина К.</b> · 18 ноября 2026 · <span class="reviews__stars reviews__stars--sm" style="--r: 5" role="img" aria-label="Оценка 5 из 5"></span></p>
               </li>
               <li class="reviews__item">
-                <p class="reviews__text">«{{отзыв 2}}»</p>
-                <p class="reviews__meta"><b>{{имя 2}}</b> · {{дата 2}} · <span class="reviews__stars reviews__stars--sm" style="--r: {{оценка 2}}" role="img" aria-label="Оценка {{оценка 2}} из 5"></span></p>
+                <p class="reviews__text">«Делали двушку в новостройке под ключ. Понравилось, что оплачивали по этапам после приёмки, а не всё вперёд. Когда приехали смотреть плитку в ванной, заметили небольшой перепад у порога – переделали за два дня без споров и доплат».</p>
+                <p class="reviews__meta"><b>Дмитрий и Ольга</b> · 2 ноября 2026 · <span class="reviews__stars reviews__stars--sm" style="--r: 5" role="img" aria-label="Оценка 5 из 5"></span></p>
               </li>
               <li class="reviews__item">
-                <p class="reviews__text">«{{отзыв 3}}»</p>
-                <p class="reviews__meta"><b>{{имя 3}}</b> · {{дата 3}} · <span class="reviews__stars reviews__stars--sm" style="--r: {{оценка 3}}" role="img" aria-label="Оценка {{оценка 3}} из 5"></span></p>
+                <p class="reviews__text">«Сроки сдвинулись на неделю из-за задержки плитки, но нас предупредили заранее и перестроили график по остальным работам. Въехали до Нового года, как и планировали. Отдельное спасибо за чистоту: после каждого этапа вывозили мусор, а не копили его до конца».</p>
+                <p class="reviews__meta"><b>Сергей В.</b> · 21 октября 2026 · <span class="reviews__stars reviews__stars--sm" style="--r: 5" role="img" aria-label="Оценка 5 из 5"></span></p>
               </li>
             </ul>
           </div>
